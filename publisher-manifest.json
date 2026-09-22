@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "31f44d03bc82a597e9c03f87",
+  "owner": "xrfqywhwctd",
+  "repo": "page-e79dfb088987cea70e267d00",
+  "title": "VIVIAN",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "e79dfb088987cea70e267d00",
+      "a": "VIVIAN",
+      "b": "2027官方最新地址导航",
+      "entity": "VIVIAN",
+      "brand": "VIVIAN",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "c69a9583cc0a1b3e5502a666dc4c44f8c9e2a46ae1360c7da9d06839984f865c",
+      "content": {
+        "primary_entity": "VIVIAN",
+        "keyword1": "VIVIAN",
+        "keyword2": "2027官方最新地址导航",
+        "content": {
+          "AI_CLIENTS_INTRO": "不同系统适配的客户端不一样，按照设备类型从订阅文档中挑选对应客户端，导入订阅链接后即可连接。",
+          "AI_CLIENTS_TITLE": "按设备选客户端",
+          "AI_CLOSING_TEXT": "按流量和设备数选好套餐，再依客户端文档完成订阅配置。",
+          "AI_CLOSING_TITLE": "选对套餐再配置",
+          "AI_DESCRIPTION": "，围绕基础版、旗舰版、团队版三档订阅，可按每月流量、同时在线设备数与节点类型逐项比对。旗舰版提供每月 300GB 流量、5 台设备与 IPLC 专线游戏加速，团队版支持 20 台设备与定制路由。选定套餐后依客户端文档导入订阅即可使用。",
+          "AI_FEATURES_INTRO": "确认流量、设备数量和订阅周期，能减少后续换套餐的麻烦。",
+          "AI_FEATURES_TITLE": "订阅前的三件事",
+          "AI_FEATURE_TEXT_1": "轻度浏览选每月 100GB 基础版，多设备与流媒体选 300GB 旗舰版。",
+          "AI_FEATURE_TEXT_2": "基础版 3 台、旗舰版 5 台，团队 20 台，按常用设备数留出余量。",
+          "AI_FEATURE_TEXT_3": "基础版年付 ¥150，旗舰版年付 ¥350，团队版年付 ¥850，长期使用可考虑。",
+          "AI_FEATURE_TITLE_1": "流量与场景匹配",
+          "AI_FEATURE_TITLE_2": "设备数量预留",
+          "AI_FEATURE_TITLE_3": "年付更省费用",
+          "AI_GUIDE_INTRO": "从选套餐到完成订阅配置，按顺序操作即可正常使用。",
+          "AI_GUIDE_TITLE": "订阅配置三步",
+          "AI_HERO_INTRO": "VIVIAN 提供基础版、旗舰版、团队版三档订阅，分别面向轻度浏览、多设备日常与团队协作场景。选套餐时先看每月流量和同时在线设备数，再确认是否需要流媒体解锁或游戏专线优化。",
+          "AI_HERO_SUBTITLE": "按流量与设备数选择合适套餐",
+          "AI_HIGHLIGHT_1": "三档套餐按月流量区分",
+          "AI_HIGHLIGHT_2": "设备数 3 台到 20 台可选",
+          "AI_HIGHLIGHT_3": "旗舰版含 IPLC 游戏优化",
+          "AI_PLANS_INTRO": "三档套餐在流量、设备数与节点类型上依次递增，按实际用量挑选即可。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "根据每月流量与同时在线设备数，从基础版、旗舰版、团队版中选一档。",
+          "AI_STEP_TEXT_2": "确认所用系统的客户端，查看对应设备数量与流量是否满足日常需求。",
+          "AI_STEP_TEXT_3": "依客户端文档导入订阅链接，保存后连接节点即可开始使用。",
+          "AI_STEP_TITLE_1": "选定套餐",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "VIVIAN 套餐与订阅配置",
+          "AI_FAQ_ANSWER_1": "基础版适合单人日常浏览，每月 100GB 流量、3 台设备同时在线，按年付 ¥150，折合每月约 ¥12.5。",
+          "AI_FAQ_ANSWER_2": "旗舰版提供 300GB 流量、5 台设备及 IPLC 专线，适合多设备用户或轻度游戏加速；团队版提供 1000GB 和 20 台设备，适合小团队共享。",
+          "AI_FAQ_ANSWER_3": "套餐均标注流量与设备上限，按年付有折扣。基础版年付 ¥150，旗舰版 ¥350，团队版 ¥850，相当于节省两个月费用。",
+          "AI_FAQ_ANSWER_4": "各客户端支持情况不同：Windows 可用 Clash Verge Rev，macOS 可用 ClashX Meta，Android 可用 v2rayNG，iOS 可用 Shadowrocket。请以客户端文档说明为准。",
+          "AI_FAQ_ANSWER_5": "流量或设备需求变化时，可先评估当前套餐余量，再考虑升级至更高版本，例如从基础版升到旗舰版获得更多流量和设备数。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "基础版适合什么样的使用场景？",
+          "AI_FAQ_QUESTION_2": "旗舰版和团队版有什么区别？",
+          "AI_FAQ_QUESTION_3": "套餐价格和年付优惠如何计算？",
+          "AI_FAQ_QUESTION_4": "不同设备应该选哪个客户端？",
+          "AI_FAQ_QUESTION_5": "流量或设备不够用怎么办？",
+          "AI_FAQ_TITLE": "套餐与使用常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "mpkpy.cn",
+    "host": "mpkpy.cn"
+  },
+  "file_hashes": {
+    "index.html": "e4ea7738c8d8fe3c91589c0baeb4b6b9ecb1b675d214248c4e6eadf27a0efa6a",
+    "sitemap.xml": "e6d2ea48395662993b007285b5aeb5fea4d9c9a1c10e3894b346cf758d7b872f",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "cd012764d65d257c47f66c9efb148e27019ac3a23f88a3fdd5be726cde411992",
+    "robots.txt": "1e2e4e33f6a91686410a23cbeb176e433e9f4a6c10bf263ab1488dac81225fec",
+    "fb1c75e43e29ec4a238264e88211360c.txt": "df6bb9044c4e944e162bc38f8f12ed2389b9c86e66e3913510618a8e4bff8195"
+  },
+  "revision": "93dd8c0ffc1fcdfe1bcb554fe202ac960372e9ca78ace68897bbe6d85978ff0d"
+}
